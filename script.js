@@ -115,6 +115,7 @@ function openZoom(img) {
   zoomClone.style.width = zoomOriginRect.width + 'px';
   zoomClone.style.height = zoomOriginRect.height + 'px';
   document.body.appendChild(zoomClone);
+  zoomClone.addEventListener('click', closeZoom);
 
   zoomBackdrop.classList.add('open');
 
