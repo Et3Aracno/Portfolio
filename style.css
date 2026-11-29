@@ -291,6 +291,7 @@ h1,h2,h3{ font-family:var(--font-heading); margin:0; }
   display:grid;
   grid-template-columns:repeat(3, 1fr);
   gap:22px;
+  align-items:start;
 }
 .project-card{
   background:var(--bg-elevated);
